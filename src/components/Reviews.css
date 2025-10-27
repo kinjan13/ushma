@@ -1,0 +1,224 @@
+/* ---------------- REVIEW SECTION ---------------- */
+
+.reviews-section {
+  background: #fff;
+  padding: 70px 10% 50px; /* reduced bottom padding for closer spacing with FAQ */
+  text-align: center;
+  margin-bottom: 20px; /* smaller space before FAQ section */
+}
+
+.reviews-header .tag {
+  background: #eef;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.reviews-header h1 {
+  font-size: 52px;
+  font-weight: 800;
+  margin-bottom: 45px;
+  color: #111;
+}
+
+.reviews-header .highlight {
+  color: #e23a2d;
+}
+
+.reviews-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* slightly reduced gap between review cards */
+  flex-wrap: wrap;
+}
+
+.review-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 28px;
+  max-width: 340px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.review-logo {
+  height: 38px;
+  margin-bottom: 18px;
+}
+
+.review-quote {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.review-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.reviewer-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.review-footer h3 {
+  font-weight: 700;
+  font-size: 15px;
+  color: #111;
+}
+
+.review-footer p {
+  font-size: 13px;
+  color: #555;
+}
+
+.quote-icon {
+  position: absolute;
+  right: 0;
+  font-size: 26px;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .reviews-header h1 {
+    font-size: 34px;
+  }
+
+  .reviews-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .review-card {
+    width: 100%;
+    max-width: 90%;
+  }
+}
+
+
+/* ---------------- FAQ SECTION ---------------- */
+
+.faq-section {
+  background-color: #fff;
+  padding: 50px 10%; /* reduced top & bottom */
+  text-align: center;
+  border-radius: 20px;
+  margin-top: 10px; /* much smaller gap between reviews and FAQ */
+}
+
+.faq-header .faq-tag {
+  display: inline-block;
+  background: #ece9ff;
+  color: #333;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.faq-header h1 {
+  font-size: 40px;
+  font-weight: 800;
+  color: #111;
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+
+.faq-header .highlight {
+  color: #e23a2d;
+}
+
+/* FAQ Items */
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: #f3f1ff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  background: #ece9ff;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.faq-toggle {
+  font-size: 22px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-toggle {
+  transform: rotate(180deg);
+}
+
+/* FAQ Answer */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+  color: #333;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-top: 6px;
+  transition: all 0.4s ease;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 160px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .faq-header h1 {
+    font-size: 30px;
+    margin-bottom: 25px;
+  }
+
+  .faq-section {
+    padding: 45px 6%;
+    margin-top: 5px; /* minimal gap between sections */
+  }
+}

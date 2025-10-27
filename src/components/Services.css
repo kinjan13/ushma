@@ -1,0 +1,375 @@
+/* =========================================
+   ✅ SERVICES SECTION
+   ========================================= */
+.services-section {
+  background-color: #f2f8ff;
+  padding: 60px 10%;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-header .tag {
+  display: inline-block;
+  background: #e6f0ff;
+  color: #003366;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.services-header h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #1d1d1f;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  line-height: 1.3;
+}
+
+.services-header .highlight {
+  color: #e23a2d;
+}
+
+/* Services Layout */
+.services-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.services-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h2 {
+  color: #1d1d1f;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  color: #6e6e78;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.service-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover .service-img {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================================
+   ✅ OPTIMIZE SECTION
+   ========================================= */
+.optimize-section {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.optimize-section h2 {
+  font-size: 60px;
+  font-weight: 800;
+  margin: 20px 0 40px;
+  color: #111;
+}
+
+.optimize-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.optimize-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fbff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  margin-bottom: 30px;
+}
+
+.optimize-card:hover {
+  transform: translateY(-3px);
+}
+
+.optimize-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.optimize-text {
+  flex: 1;
+  text-align: left;
+  padding: 0 20px;
+}
+
+.optimize-text h3 {
+  color: #e23a2d;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.optimize-text p {
+  font-size: 17px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.optimize-text ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+.optimize-text li {
+  color: #222;
+  font-size: 16px;
+  margin-bottom: 6px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.optimize-text li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #e23a2d;
+}
+
+.optimize-icons img {
+  width: 60px;
+  margin-right: 8px;
+}
+
+.optimize-img {
+  width: 40%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* =========================================
+   ✅ TRUSTED BRANDS SECTION
+   ========================================= */
+.trusted-section {
+  background: lavender;
+  padding: 80px 10%;
+  border-radius: 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.trusted-content {
+  max-width: 800px;
+  margin: 0 auto 50px;
+}
+
+.trusted-tag {
+  display: block;
+  font-weight: 700;
+  color: #6a0dad;
+  font-size: 16px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.trusted-content h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #4b0082;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.trusted-content p {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.trusted-logos-wrapper {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.trusted-logos {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  width: max-content;
+  animation: scrollBrands 25s linear infinite;
+}
+
+.trusted-logos img {
+  height: 80px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.9;
+  transition: all 0.3s ease;
+}
+
+.trusted-logos img:hover {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* Smooth infinite scroll animation */
+@keyframes scrollBrands {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause animation on hover */
+.trusted-section:hover .trusted-logos {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   ✅ RESPONSIVE STYLES
+   ========================================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .services-header h1 {
+    font-size: 36px;
+  }
+
+  .services-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .optimize-card,
+  .optimize-card.reverse {
+    flex-direction: column;
+  }
+
+  .optimize-img {
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .optimize-text {
+    padding: 0;
+    text-align: center;
+  }
+
+  .trusted-content h1 {
+    font-size: 36px;
+  }
+
+  .trusted-logos {
+    gap: 50px;
+    animation-duration: 30s;
+  }
+
+  .trusted-logos img {
+    height: 70px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .services-section {
+    padding: 40px 5%;
+  }
+
+  .services-header h1 {
+    font-size: 28px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .optimize-section h2 {
+    font-size: 36px;
+  }
+
+  .optimize-card {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .trusted-section {
+    padding: 60px 20px;
+  }
+
+  .trusted-content h1 {
+    font-size: 26px;
+  }
+
+  .trusted-content p {
+    font-size: 15px;
+  }
+
+  .trusted-logos {
+    gap: 35px;
+    animation-duration: 35s;
+  }
+
+  .trusted-logos img {
+    height: 55px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+  .trusted-content h1 {
+    font-size: 22px;
+  }
+
+  .trusted-content p {
+    font-size: 13px;
+  }
+
+  .trusted-logos img {
+    height: 45px;
+  }
+}

@@ -1,0 +1,146 @@
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 60px;
+  background-color: #fafafc;
+  flex-wrap: wrap;
+}
+
+/* Left Section */
+.home-left {
+  flex: 1;
+  max-width: 600px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #e8f1ff;
+  color: #3a7af3;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.home-left h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: #1d1d1f;
+}
+
+.home-left .highlight {
+  color: #e23a2d;
+}
+
+.home-left p {
+  color: #6e6e78;
+  font-size: 18px;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+.cta {
+  background-color: #e23a2d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  background-color: #c93023;
+}
+
+/* Right Section */
+.home-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-left: 40px;
+}
+
+/* Static top image */
+.home-img-large {
+  width: 250px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+/* Carousel container */
+/* Right Section */
+.home-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-left: 40px;
+}
+
+/* Static top image */
+.home-img-large {
+  width: 250px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  margin-right: 30px;
+}
+
+/* Carousel container */
+.carousel {
+  height: 500px; 
+  width: 400px;  
+  overflow: hidden;
+  position: relative;
+  border-radius: 15px;
+}
+
+/* Track inside carousel */
+.carousel-track {
+  display: flex;
+  flex-direction: column;
+  animation: scrollUp 14s linear infinite; 
+}
+
+/* Individual images inside carousel */
+.carousel-track img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+
+}
+
+/* Infinite vertical scroll animation */
+@keyframes scrollUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+
+
+/* Responsive */
+@media (max-width: 992px) {
+  .home {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-right {
+    margin-left: 0;
+    margin-top: 40px;
+  }
+}
